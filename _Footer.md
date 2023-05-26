@@ -36,6 +36,8 @@ https://app.genmymodel.com/api/projects/_WhuBMPnMEe2JlLbgf0QSMg/diagrams/_WhuBM_
 
 # Clase Plan con atributos y tipo:
     precio: number;
+    Relación: de agregación - (muchos * a uno 1 ) con: Plataforma 
+    
 
 
 # Clase Episodio con atributos, tipo y relación: 
@@ -43,4 +45,4 @@ https://app.genmymodel.com/api/projects/_WhuBMPnMEe2JlLbgf0QSMg/diagrams/_WhuBM_
     nombre: string;
     resumen: string;
     duracion: number;
-    Relación: (uno o muchos 1..* a uno 1 ) con: series: Serie[] 
+    Relación: de composición - (uno o muchos 1..* a uno 1 ) con: series: Serie[] 
